@@ -2,3 +2,4 @@
 *.pyc
 issues/*sharon.txt
 issues/issue50.txt
+.DS_Store
